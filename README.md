@@ -69,7 +69,7 @@ Turns irregular practice into a daily habit with automated tracking and reminder
 ## 📊 Coding Activity
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/rangeshj13?theme=dark&ext=heatmap" alt="LeetCode stats" width="460" />
+  <img src="https://leetcard.jacoblin.cool/sanjaysanjith2004?theme=dark&ext=heatmap" alt="LeetCode stats" width="460" />
 </p>
 
 <p align="center">
