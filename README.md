@@ -73,8 +73,8 @@ Turns irregular practice into a daily habit with automated tracking and reminder
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rangeshj13&show_icons=true&theme=dark" alt="GitHub stats" height="170" />
-  <img src="https://streak-stats.demolab.com?user=rangeshj13&theme=dark" alt="GitHub streak" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api?username=sanjaysanjith2004&show_icons=true&theme=dark" alt="GitHub stats" height="170" />
+  <img src="https://streak-stats.demolab.com?user=sanjaysanjith2004&theme=dark" alt="GitHub streak" height="170" />
 </p>
 
 ---
