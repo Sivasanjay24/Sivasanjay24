@@ -82,9 +82,9 @@ A MERN stack-based community event management platform that helps users discover
 
 ## 📊 Coding Activity
 
-\<p align="center">   \<img src="[https://leetcard.jacoblin.cool/sanjaysanjith2004?theme=dark&ext=heatmap](https://leetcard.jacoblin.cool/sanjaysanjith2004?theme=dark\&ext=heatmap)" alt="LeetCode Stats" width="460" /> \</p>
+<p align="center">   <img src="[https://leetcard.jacoblin.cool/sanjaysanjith2004?theme=dark&ext=heatmap](https://leetcard.jacoblin.cool/sanjaysanjith2004?theme=dark\&ext=heatmap)" alt="LeetCode Stats" width="460" /> </p>
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark](https://github-readme-stats.vercel.app/api?username=Sivasanjay24\&show_icons=true\&theme=dark)" alt="GitHub Stats" height="170" />   \<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark](https://streak-stats.demolab.com?user=Sivasanjay24\&theme=dark)" alt="GitHub Streak" height="170" /> \</p>
+<p align="center">   <img src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark](https://github-readme-stats.vercel.app/api?username=Sivasanjay24\&show_icons=true\&theme=dark)" alt="GitHub Stats" height="170" />   <img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark](https://streak-stats.demolab.com?user=Sivasanjay24\&theme=dark)" alt="GitHub Streak" height="170" /> </p>
 
 ---
 
@@ -106,6 +106,6 @@ St. Joseph's Institute of Technology, Chennai
 
 ---
 
-\<p align="center">
+<p align="center">
 &#x20; 💻 \<b>Always learning. Always building. Always improving.\</b>
-\</p>
+</p>
