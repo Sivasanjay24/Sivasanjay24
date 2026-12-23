@@ -1,90 +1,111 @@
 # Hi there 👋 I'm Sivasanjay S
 
-### Software Development Engineer · Full-Stack 
+### Software Development Engineer | Full-Stack Developer
 
 B.E. Computer Science and Engineering, 2026 · Chennai, India
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sivasanjay-s/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/sanjaysanjith2004/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanjaysanjith2004@gmail.com)
 
-- 💼 **Open to full-time Software Development Engineer roles**
-- 🧠 Strong in DSA and OOP with C++
-- 🛠️ I build with React, Node.js,REST APIs and SQL/NoSQL databases
-- 🔥 50+ day LeetCode solving streak
+\
+
+
+- 💼 Open to full-time Software Engineer and Full-Stack Developer opportunities.
+- 🧠 Practicing Data Structures and Algorithms using C++.
+- 🛠️ Building full-stack applications using React, Node.js, Express.js and MongoDB.
+- 🤖 Interested in Machine Learning, AI and real-world software engineering.
+- 🚀 Passionate about building scalable applications and solving challenging problems.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🌾 [SOILS: AI Crop Advisory App](https://github.com/rangeshj13/SOILS)
-*Smart India Hackathon problem statement SIH25010*
+### 🤟 Indian Sign Language Detection and Interpretation
 
-Helps small farmers spot crop disease early and plan for weather risks, using a single leaf photo from their phone.
+A real-time Indian Sign Language recognition system that detects hand gestures and translates them into understandable text.
 
-- 🎯 **~95% disease-detection accuracy** across **14 crops**
-- ⚡ Advice delivered in **under 3 seconds**
-- 🌐 Local-language translation, so farmers read advice in their own language
-- 🧩 MobileNetV2 model served through REST APIs, with multi-crop diagnosis and weather advisories in one app
+- 🎯 Detects hand landmarks using MediaPipe Hands.
+- ✋ Extracts and processes hand landmark coordinates for gesture recognition.
+- 🧠 Uses a Random Forest classifier to recognize sign language gestures.
+- 💬 Converts recognized gestures into text through a sentence formation module.
+- 🔊 Supports text output and optional text-to-speech functionality.
 
-`React` `Python` `MobileNetV2` `REST APIs`
+`Python` `MediaPipe` `Machine Learning` `Random Forest`
 
-### 📈 [LeetCode Discipline Tracker](https://github.com/rangeshj13/leetcode_tracker)
+### 📅 Community Calendar
 
-Turns irregular practice into a daily habit with automated tracking and reminders.
+A MERN stack-based community event management platform that helps users discover, organize and manage local events.
 
-- 👥 Used by **5+ peers**
-- 📆 **Doubled** monthly active practice days
-- 🔔 Telegram streak reminders, daily practice plans and problem recommendations
-- 📊 Python pipeline on the LeetCode GraphQL API, with SQLite history and a Streamlit dashboard
+- 📆 Provides a centralized platform for discovering community events.
+- ➕ Supports creating, updating and managing event information.
+- 🔍 Enables users to browse and explore upcoming events.
+- 🔗 Integrates REST APIs for communication between frontend and backend.
+- 🗄️ Uses MongoDB for storing event and application data.
 
-`Python` `SQLite` `Streamlit` `GraphQL` `Telegram API`
+`MongoDB` `Express.js` `React` `Node.js` `REST APIs`
 
 ---
 
 ## 💼 Experience
 
-**Frontend Developer Intern** · Sowdamin Technologies Pvt. Ltd. · Remote · Jun – Jul 2025
+**Full-Stack Developer Intern** · Zuntra Digital Private Limited
 
-- Led front-end development of a responsive, real-time operations dashboard
-- Built live traffic, sales, storage and expense views with JavaScript and Chart.js
-- Cut load time by **~35%** through lazy-loaded charts and minified assets
+- Developed web application features for an art gallery platform using the MERN stack.
+- Built frontend pages for artwork uploads, individual artwork displays and collaborative artwork.
+- Integrated backend APIs with MongoDB for managing application data.
+- Worked with Cloudinary for image storage and media management.
+- Contributed to building responsive and user-friendly interfaces.
+
+`React` `Node.js` `Express.js` `MongoDB` `Cloudinary`
 
 ---
 
 ## 🧰 Tech Stack
 
-**Languages and databases**
+**Programming Languages**
 
-![Languages and databases](https://skillicons.dev/icons?i=java,python,js,mysql,mongodb,sqlite)
 
-**Web and tools**
 
-![Web and tools](https://skillicons.dev/icons?i=html,css,react,nodejs,express,git,github,vscode,linux)
+**Frontend Development**
 
-**Also:** Streamlit · DSA · OOP · Operating Systems · System Design
+
+
+**Backend and Databases**
+
+
+
+**Tools and Technologies**
+
+
+
+**Also:** Data Structures and Algorithms · OOP · DBMS · Operating Systems · Computer Networks · Machine Learning
 
 ---
 
 ## 📊 Coding Activity
 
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/sanjaysanjith2004?theme=dark&ext=heatmap" alt="LeetCode stats" width="460" />
-</p>
+\<p align="center">   \<img src="[https://leetcard.jacoblin.cool/sanjaysanjith2004?theme=dark&ext=heatmap](https://leetcard.jacoblin.cool/sanjaysanjith2004?theme=dark\&ext=heatmap)" alt="LeetCode Stats" width="460" /> \</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sanjaysanjith2004&show_icons=true&theme=dark" alt="GitHub stats" height="170" />
-  <img src="https://streak-stats.demolab.com?user=sanjaysanjith2004&theme=dark" alt="GitHub streak" height="170" />
-</p>
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME\&show_icons=true\&theme=dark)" alt="GitHub Stats" height="170" />   \<img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark](https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME\&theme=dark)" alt="GitHub Streak" height="170" /> \</p>
 
 ---
 
-## 🎓 Education and Certifications
+## 🎓 Education
 
-- **B.E. Computer Science and Engineering**, St. Joseph's Institute of Technology, Chennai (2022 – 2026), CGPA 7.99/10
-- Intro to Machine Learning (NPTEL)
-- Principles of Generative AI and AI Primer (Infosys Springboard)
+**B.E. Computer Science and Engineering**
+
+St. Joseph's Institute of Technology, Chennai
+
+2022 – 2026
 
 ---
 
-<p align="center">📫 <b>Hiring? Reach me at <a href="mailto:rangeshj13@gmail.com">rangeshj13@gmail.com</a></b></p>
+## 📜 Certifications
+
+- Introduction to Machine Learning – NPTEL
+- Principles of Generative AI – Infosys Springboard
+- AI Primer – Infosys Springboard
+
+---
+
+\<p align="center">
+&#x20; 💻 \<b>Always learning. Always building. Always improving.\</b>
+\</p>
