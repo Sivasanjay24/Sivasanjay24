@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Sivasanjay%20S&fontSize=44&fontColor=ffffff" width="100%" alt="Sivasanjay S" />
 
-### 💻 Full Stack Developer · B.E. Computer Science, 2026 · Chennai
+### 💻 Software Developer · B.E. Computer Science, 2026 · Chennai
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-sivasanjay-s.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sivasanjay-s/)
