@@ -1,111 +1,73 @@
-# Hi there 👋 I'm Sivasanjay S
+<div align="center">
 
-### Software Development Engineer | Full-Stack Developer
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Sivasanjay%20S&fontSize=44&fontColor=ffffff" width="100%" alt="Sivasanjay S" />
 
-B.E. Computer Science and Engineering, 2026 · Chennai, India
+### 💻 Full Stack Developer · B.E. Computer Science, 2026 · Chennai
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-sivasanjay-s.vercel.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/sivasanjay-s/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/sanjaysanjith2004)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanjaysanjith2004@gmail.com)
 
-\
+</div>
 
+## 🙋 About Me
 
-- 💼 Open to full-time Software Engineer and Full-Stack Developer opportunities.
-- 🧠 Practicing Data Structures and Algorithms using C++.
-- 🛠️ Building full-stack applications using React, Node.js, Express.js and MongoDB.
-- 🤖 Interested in Machine Learning, AI and real-world software engineering.
-- 🚀 Passionate about building scalable applications and solving challenging problems.
+I build web applications end to end with **React, Node.js, Express and MongoDB**, and I have a solid grounding in data structures, algorithms, operating systems and computer networks.
 
----
+- 💼 Interned as a Full Stack Developer at **Zuntra Digital**
+- 🤟 Built a real-time **Indian Sign Language recognition** system
+- 🎯 Open to **SDE and Full Stack Developer** roles
+
+## 🛠️ Technical Skills
+
+| Area | Skills |
+|---|---|
+| **Languages** | ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) REST APIs |
+| **Databases** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) |
+| **Tools** | Git · GitHub · Postman · Cloudinary · Linux · VS Code · Vercel · Render |
+| **Core CS** | DSA · OOP · DBMS · Operating Systems · Computer Networks |
 
 ## 🚀 Featured Projects
 
-### 🤟 Indian Sign Language Detection and Interpretation
-
-A real-time Indian Sign Language recognition system that detects hand gestures and translates them into understandable text.
-
-- 🎯 Detects hand landmarks using MediaPipe Hands.
-- ✋ Extracts and processes hand landmark coordinates for gesture recognition.
-- 🧠 Uses a Random Forest classifier to recognize sign language gestures.
-- 💬 Converts recognized gestures into text through a sentence formation module.
-- 🔊 Supports text output and optional text-to-speech functionality.
-
-`Python` `MediaPipe` `Machine Learning` `Random Forest`
-
 ### 📅 Community Calendar
+Residents submit community events and an admin approves them before publishing.
+- Month view with search and category filtering (React, FullCalendar)
+- REST API with Mongoose validation, JWT-protected admin routes and rate-limited login
 
-A MERN stack-based community event management platform that helps users discover, organize and manage local events.
+`React` `Node.js` `Express` `MongoDB` `JWT`
 
-- 📆 Provides a centralized platform for discovering community events.
-- ➕ Supports creating, updating and managing event information.
-- 🔍 Enables users to browse and explore upcoming events.
-- 🔗 Integrates REST APIs for communication between frontend and backend.
-- 🗄️ Uses MongoDB for storing event and application data.
+### 🤟 Indian Sign Language Recognition
+Real-time sign language recognition web app with **90%+ accuracy**.
 
-`MongoDB` `Express.js` `React` `Node.js` `REST APIs`
-
----
+`Python` `PyTorch` `MediaPipe` `WebRTC`
 
 ## 💼 Experience
 
-**Full-Stack Developer Intern** · Zuntra Digital Private Limited
-
-- Developed web application features for an art gallery platform using the MERN stack.
-- Built frontend pages for artwork uploads, individual artwork displays and collaborative artwork.
-- Integrated backend APIs with MongoDB for managing application data.
-- Worked with Cloudinary for image storage and media management.
-- Contributed to building responsive and user-friendly interfaces.
-
-`React` `Node.js` `Express.js` `MongoDB` `Cloudinary`
-
----
-
-## 🧰 Tech Stack
-
-**Programming Languages**
-
-
-
-**Frontend Development**
-
-
-
-**Backend and Databases**
-
-
-
-**Tools and Technologies**
-
-
-
-**Also:** Data Structures and Algorithms · OOP · DBMS · Operating Systems · Computer Networks · Machine Learning
-
----
-
-## 📊 Coding Activity
-
-<p align="center">   <img src="[https://leetcard.jacoblin.cool/sanjaysanjith2004?theme=dark&ext=heatmap](https://leetcard.jacoblin.cool/sanjaysanjith2004?theme=dark\&ext=heatmap)" alt="LeetCode Stats" width="460" /> </p>
-
-<p align="center">   <img src="[https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=dark](https://github-readme-stats.vercel.app/api?username=Sivasanjay24\&show_icons=true\&theme=dark)" alt="GitHub Stats" height="170" />   <img src="[https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark](https://streak-stats.demolab.com?user=Sivasanjay24\&theme=dark)" alt="GitHub Streak" height="170" /> </p>
-
----
+**Full Stack Developer Intern · Zuntra Digital** (June – August 2025)
+- Built an artwork-sharing app with React, Express and MongoDB
+- Implemented image uploads with Multer and Cloudinary
+- Added REST endpoints, search and JWT-protected uploads
 
 ## 🎓 Education
 
-**B.E. Computer Science and Engineering**
-
-St. Joseph's Institute of Technology, Chennai
-
-2022 – 2026
-
----
+**B.E. Computer Science**, St. Joseph's Institute of Technology, Chennai (2022 – 2026) · CGPA 8.34
 
 ## 📜 Certifications
 
-- Introduction to Machine Learning – NPTEL
-- Principles of Generative AI – Infosys Springboard
-- AI Primer – Infosys Springboard
+Introduction to MongoDB (MongoDB) · Networking Basics (Cisco) · Introduction to Cyber Security (Cisco) · Python Essentials
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Sivasanjay24&show_icons=true&theme=tokyonight" height="165" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sivasanjay24&layout=compact&theme=tokyonight" height="165" alt="Top languages" />
+
+</div>
 
 ---
 
-<p align="center">
-&#x20; 💻 \<b>Always learning. Always building. Always improving.\</b>
-</p>
+<div align="center">⭐ Thanks for visiting! Let's connect.</div>
