@@ -63,8 +63,8 @@ Introduction to MongoDB (MongoDB) · Networking Basics (Cisco) · Introduction t
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Sivasanjay24&show_icons=true&theme=tokyonight" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sivasanjay24&layout=compact&theme=tokyonight" height="165" alt="Top languages" />
+<img src="./profile/stats.svg" height="165" alt="GitHub stats" />
+<img src="./profile/top-langs.svg" height="165" alt="Top languages" />
 
 </div>
 
