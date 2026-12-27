@@ -59,6 +59,16 @@ Real-time sign language recognition web app with **90%+ accuracy**.
 
 Introduction to MongoDB (MongoDB) · Networking Basics (Cisco) · Introduction to Cyber Security (Cisco) · Python Essentials
 
+## 🧩 LeetCode Stats
+ 
+<div align="center">
+ 
+<a href="https://leetcode.com/u/sanjaysanjith2004">
+  <img src="https://leetcard.jacoblin.cool/sanjaysanjith2004?theme=dark&ext=heatmap" alt="LeetCode stats and heatmap" />
+</a>
+ 
+</div>
+
 ## 📊 GitHub Stats
 
 <div align="center">
